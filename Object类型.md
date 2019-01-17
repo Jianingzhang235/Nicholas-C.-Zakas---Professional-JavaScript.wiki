@@ -1,6 +1,8 @@
 Object 的每个实例都具有下列属性和方法。
+
  constructor：保存着用于创建当前对象的函数。对于前面的例子而言，构造函数（constructor）
 就是Object()。
+
  hasOwnProperty(propertyName)：用于检查给定的属性在当前对象实例中（而不是在实例
 的原型中）是否存在。其中，作为参数的属性名（propertyName）必须以字符串形式指定（例
 如：o.hasOwnProperty("name")）。
